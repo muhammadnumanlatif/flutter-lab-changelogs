@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Changelogs Explorer — Documentation | flutter-lab.com</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.6; color: #1e293b; max-width: 900px; margin: 0 auto; padding: 32px 20px; background: #f8fafc; }
+    header { background: #0f172a; color: #f8fafc; padding: 28px; border-radius: 16px; display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+    header img { width: 52px; height: 52px; object-fit: contain; }
+    h1, h2, h3 { color: #0f172a; }
+    header h1 { color: #fff; margin: 0; font-size: 1.5rem; }
+    header p { color: #94a3b8; margin: 4px 0 0; font-size: 0.95rem; }
+    section { background: #fff; padding: 24px; border-radius: 12px; border: 1px solid #e2e8f0; margin-bottom: 20px; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 14px; border-radius: 8px; overflow-x: auto; }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.9em; }
+    table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    th, td { text-align: left; padding: 10px; border-bottom: 1px solid #e2e8f0; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="../assets/images/flutter-lab-light-logo.png" alt="flutter-lab.com" />
+    <div>
+      <h1>Smart Changelogs Explorer (Android &amp; iOS)</h1>
+      <p>Official Buyer Documentation • By <strong>flutter-lab.com</strong></p>
+    </div>
+  </header>
+
+  <section>
+    <h2>1. Requirements &amp; Quick Setup</h2>
+    <ul>
+      <li><strong>Flutter SDK:</strong> 3.32.5 or newer (Dart SDK 3.9+)</li>
+      <li><strong>Target Platforms:</strong> Android (API 21+) &amp; iOS (15.0+)</li>
+      <li><strong>IDEs:</strong> VS Code or Android Studio + Xcode (for iOS builds)</li>
+    </ul>
+    <pre><code>flutter pub get
+flutter analyze
+flutter test
+flutter run</code></pre>
+  </section>
+
+  <section>
+    <h2>2. Rebranding Guide</h2>
+    <ol>
+      <li><strong>App Name &amp; Author:</strong> Edit <code>lib/core/config/api_config.dart</code> (<code>appName</code>, <code>authorName</code>), <code>android/app/src/main/AndroidManifest.xml</code> (<code>android:label</code>), and <code>ios/Runner/Info.plist</code> (<code>CFBundleDisplayName</code>).</li>
+      <li><strong>Package / Bundle ID:</strong> Update <code>applicationId</code> in <code>android/app/build.gradle.kts</code> and <code>PRODUCT_BUNDLE_IDENTIFIER</code> in <code>ios/Runner.xcodeproj/project.pbxproj</code>.</li>
+      <li><strong>Logo &amp; Theme Colors:</strong> Replace <code>assets/images/flutter-lab-light-logo.png</code> and adjust <code>MotionTokens.brandSeedColor</code> / <code>brandDarkSurface</code> in <code>lib/core/theme/motion_tokens.dart</code>.</li>
+      <li><strong>Rive Animations:</strong> Drop custom <code>.riv</code> state-machine files into <code>assets/animations/</code> matching <code>api_health_rig.riv</code>, <code>risk_shield_rig.riv</code>, and <code>explorer_state_rig.riv</code>.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>3. Multi-API &amp; Fallback Configuration</h2>
+    <p>All free public API endpoints and circuit-breaker thresholds live in <code>lib/core/config/api_config.dart</code>. No API keys are required out of the box.</p>
+    <table>
+      <thead><tr><th>Provider</th><th>Role</th><th>Auth</th></tr></thead>
+      <tbody>
+        <tr><td>Changelogs.md</td><td>Tier 1 Primary</td><td>None</td></tr>
+        <tr><td>GitHub Raw / Releases</td><td>Tier 2 Fallback</td><td>None (Optional PAT in-app)</td></tr>
+        <tr><td>Google deps.dev v3</td><td>Tier 3a Fallback</td><td>None</td></tr>
+        <tr><td>pub.dev / npm / PyPI</td><td>Tier 3b Fallback</td><td>None</td></tr>
+        <tr><td>SharedPreferences + Seed</td><td>Tier 4 Offline</td><td>Local</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>4. Third-Party Packages &amp; Support</h2>
+    <p>Packages used: <code>http</code>, <code>shared_preferences</code>, <code>flutter_markdown</code>, <code>pub_semver</code>, <code>rive</code>, <code>flutter_animate</code>, <code>share_plus</code>.</p>
+    <p>For updates and support, visit <strong>flutter-lab.com</strong>.</p>
+  </section>
+</body>
+</html>

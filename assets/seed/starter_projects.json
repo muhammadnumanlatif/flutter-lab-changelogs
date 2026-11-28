@@ -1,0 +1,202 @@
+{
+  "projects": [
+    {
+      "id": "flutter/flutter",
+      "name": "Flutter",
+      "ecosystem": "github",
+      "description": "Google's UI toolkit for building natively compiled mobile applications from a single codebase.",
+      "repositoryUrl": "https://github.com/flutter/flutter",
+      "latestVersion": "3.32.5",
+      "sourceType": "bundledSeed",
+      "fetchedAt": "2026-11-28T12:00:00Z",
+      "releases": [
+        {
+          "version": "3.32.5",
+          "releaseDate": "2026-11-12T00:00:00Z",
+          "bumpType": "patch",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": true,
+          "changes": [
+            {
+              "category": "fixed",
+              "description": "Resolved Impeller texture upload stall on iOS 19 ProMotion displays.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            },
+            {
+              "category": "security",
+              "description": "Updated bundled BoringSSL to patch CVE-2026-4102 TLS handshake issue.",
+              "isBreaking": false,
+              "isSecurityRelated": true
+            }
+          ]
+        },
+        {
+          "version": "3.32.0",
+          "releaseDate": "2026-10-20T00:00:00Z",
+          "bumpType": "minor",
+          "hasBreakingChanges": true,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "added",
+              "description": "Added native Cupertino sheet spring physics and Impeller Vulkan fallback improvements.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            },
+            {
+              "category": "deprecated",
+              "description": "BREAKING: Deprecated legacy WillPopScope in favor of PopScope.",
+              "isBreaking": true,
+              "isSecurityRelated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dart-lang/sdk",
+      "name": "Dart SDK",
+      "ecosystem": "pub.dev",
+      "description": "Client-optimized language for fast apps on Android and iOS.",
+      "repositoryUrl": "https://github.com/dart-lang/sdk",
+      "latestVersion": "3.9.2",
+      "sourceType": "bundledSeed",
+      "fetchedAt": "2026-11-28T12:00:00Z",
+      "releases": [
+        {
+          "version": "3.9.2",
+          "releaseDate": "2026-11-10T00:00:00Z",
+          "bumpType": "patch",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "fixed",
+              "description": "Improved AOT tree-shaking for pattern-matching switch expressions.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            }
+          ]
+        },
+        {
+          "version": "3.9.0",
+          "releaseDate": "2026-10-05T00:00:00Z",
+          "bumpType": "minor",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "added",
+              "description": "Introduced pub workspace resolution speedups and enhanced null-aware elements.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "facebook/react",
+      "name": "React",
+      "ecosystem": "npm",
+      "description": "The library for web and native user interfaces.",
+      "repositoryUrl": "https://github.com/facebook/react",
+      "latestVersion": "19.2.1",
+      "sourceType": "bundledSeed",
+      "fetchedAt": "2026-11-28T12:00:00Z",
+      "releases": [
+        {
+          "version": "19.2.1",
+          "releaseDate": "2026-11-18T00:00:00Z",
+          "bumpType": "patch",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": true,
+          "changes": [
+            {
+              "category": "security",
+              "description": "Hardened Server Actions payload validation against prototype pollution.",
+              "isBreaking": false,
+              "isSecurityRelated": true
+            }
+          ]
+        },
+        {
+          "version": "19.0.0",
+          "releaseDate": "2026-08-14T00:00:00Z",
+          "bumpType": "major",
+          "hasBreakingChanges": true,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "removed",
+              "description": "BREAKING: Removed legacy ReactDOM.render and string refs.",
+              "isBreaking": true,
+              "isSecurityRelated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vitejs/vite",
+      "name": "Vite",
+      "ecosystem": "npm",
+      "description": "Next generation frontend tooling with instant HMR and Rollup/Rolldown bundling.",
+      "repositoryUrl": "https://github.com/vitejs/vite",
+      "latestVersion": "6.2.0",
+      "sourceType": "bundledSeed",
+      "fetchedAt": "2026-11-28T12:00:00Z",
+      "releases": [
+        {
+          "version": "6.2.0",
+          "releaseDate": "2026-11-21T00:00:00Z",
+          "bumpType": "minor",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "added",
+              "description": "Added Environment API stability improvements and faster CSS source maps.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fastapi/fastapi",
+      "name": "FastAPI",
+      "ecosystem": "pypi",
+      "description": "Modern, fast Python web framework for building APIs with standard type hints.",
+      "repositoryUrl": "https://github.com/fastapi/fastapi",
+      "latestVersion": "0.116.0",
+      "sourceType": "bundledSeed",
+      "fetchedAt": "2026-11-28T12:00:00Z",
+      "releases": [
+        {
+          "version": "0.116.0",
+          "releaseDate": "2026-11-15T00:00:00Z",
+          "bumpType": "minor",
+          "hasBreakingChanges": false,
+          "hasSecurityFixes": false,
+          "changes": [
+            {
+              "category": "added",
+              "description": "Added Pydantic v2.11 streaming OpenAPI schema optimizations.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            },
+            {
+              "category": "fixed",
+              "description": "Fixed WebSocket dependency injection cleanup on client disconnect.",
+              "isBreaking": false,
+              "isSecurityRelated": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
